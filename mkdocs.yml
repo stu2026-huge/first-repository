@@ -1,0 +1,6 @@
+site_name: 我的开源课程博客
+theme:
+  name: material
+nav:
+  - 首页: index.md
+  - 第一篇博客: article1.md
